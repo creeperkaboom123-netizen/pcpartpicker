@@ -1,0 +1,703 @@
+{
+ "_notes": {
+  "units": "metres for w_*, hands, bomb, ammo_crate",
+  "guns": "w_*: barrel -Z, up +Y, right side +X, origin at top of pistol grip just behind trigger. Nodes: body, mag, bolt|slide (own pivots), empties muzzle/eject/handL/handR.",
+  "hands": "origin of armL/armR = centre of the closed grasp (middle of the gripped object). Copy handL/handR position AND rotation to the arm. Use hands.glb for long guns, hands_pistol.glb for w_usp/w_glock (handL and handR coincide there on purpose).",
+  "webp": "all files need EXT_texture_webp (built in to r128 GLTFLoader). No Draco/meshopt/quantization, float attributes only, so CPU-side code is safe.",
+  "meshy": "model space barrel -X, up +Y; rotation.y=-PI/2 maps barrel to -Z. Positions approximate (about +-0.03).",
+  "vertexColors": "procedural models use COLOR_0 for edge wear; keep material.vertexColors when cloning/replacing materials."
+ },
+ "ak47": {
+  "file": "ak47.glb",
+  "bytes": 880472,
+  "tris": 14500,
+  "bbox": {
+   "min": [
+    -0.9529,
+    -0.2841,
+    -0.0799
+   ],
+   "max": [
+    0.9469,
+    0.277,
+    0.0757
+   ]
+  },
+  "barrelAxis": "-X",
+  "up": "+Y",
+  "muzzle": [
+   -0.953,
+   0.153,
+   0.024
+  ],
+  "trigger": [
+   0.25,
+   0.06,
+   0
+  ],
+  "grip": [
+   0.38,
+   -0.02,
+   0
+  ],
+  "handguard": [
+   -0.32,
+   0.12,
+   0
+  ],
+  "magazine": {
+   "top": [
+    0.05,
+    0.08,
+    0
+   ],
+   "centre": [
+    -0.02,
+    -0.09,
+    0
+   ],
+   "bottom": [
+    -0.13,
+    -0.24,
+    0
+   ]
+  },
+  "eject": [
+   0,
+   0.17,
+   -0.05
+  ],
+  "licence": "Not stated in repo; AI-generated with Meshy by the project owner (check the Meshy plan terms)",
+  "source": "assest/Meshy_AI_*_20261219_image-to-3d-texture.glb (optimised copy)"
+ },
+ "ammo_crate": {
+  "file": "ammo_crate.glb",
+  "bytes": 128684,
+  "tris": 1852,
+  "bbox": {
+   "min": [
+    -0.2006,
+    0,
+    -0.101
+   ],
+   "max": [
+    0.2006,
+    0.2335,
+    0.11
+   ]
+  },
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "bayonet": {
+  "file": "bayonet.glb",
+  "bytes": 533248,
+  "tris": 8000,
+  "bbox": {
+   "min": [
+    -0.9506,
+    -0.2308,
+    -0.1013
+   ],
+   "max": [
+    0.9478,
+    0.2307,
+    0.0951
+   ]
+  },
+  "barrelAxis": "-X",
+  "up": "+Y",
+  "tip": [
+   -0.951,
+   0.08,
+   0
+  ],
+  "grip": [
+   0.52,
+   0,
+   0
+  ],
+  "guard": [
+   0.255,
+   0,
+   0
+  ],
+  "licence": "Not stated in repo; AI-generated with Meshy by the project owner (check the Meshy plan terms)",
+  "source": "assest/Meshy_AI_*_20261219_image-to-3d-texture.glb (optimised copy)"
+ },
+ "bomb": {
+  "file": "bomb.glb",
+  "bytes": 299900,
+  "tris": 4316,
+  "bbox": {
+   "min": [
+    -0.175,
+    0,
+    -0.1175
+   ],
+   "max": [
+    0.175,
+    0.1214,
+    0.1175
+   ]
+  },
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "deagle": {
+  "file": "deagle.glb",
+  "bytes": 899116,
+  "tris": 14498,
+  "bbox": {
+   "min": [
+    -0.952,
+    -0.5023,
+    -0.1211
+   ],
+   "max": [
+    0.9479,
+    0.4989,
+    0.1176
+   ]
+  },
+  "barrelAxis": "-X",
+  "up": "+Y",
+  "muzzle": [
+   -0.952,
+   0.36,
+   -0.001
+  ],
+  "trigger": [
+   0.175,
+   0.04,
+   0
+  ],
+  "grip": [
+   0.46,
+   -0.18,
+   0
+  ],
+  "handguard": null,
+  "magazine": {
+   "top": [
+    0.4,
+    0.05,
+    0
+   ],
+   "centre": [
+    0.46,
+    -0.2,
+    0
+   ],
+   "bottom": [
+    0.54,
+    -0.49,
+    0
+   ]
+  },
+  "eject": [
+   -0.05,
+   0.4,
+   -0.08
+  ],
+  "licence": "Not stated in repo; AI-generated with Meshy by the project owner (check the Meshy plan terms)",
+  "source": "assest/Meshy_AI_*_20261219_image-to-3d-texture.glb (optimised copy)"
+ },
+ "hands": {
+  "file": "hands.glb",
+  "bytes": 298312,
+  "tris": 6152,
+  "bbox": {
+   "min": [
+    -0.1481,
+    -0.1838,
+    -0.0667
+   ],
+   "max": [
+    0.1166,
+    0.0432,
+    0.3603
+   ]
+  },
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "hands_pistol": {
+  "file": "hands_pistol.glb",
+  "bytes": 321592,
+  "tris": 6688,
+  "bbox": {
+   "min": [
+    -0.1146,
+    -0.1643,
+    -0.0747
+   ],
+   "max": [
+    0.1166,
+    0.0432,
+    0.3603
+   ]
+  },
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "m4a1": {
+  "file": "m4a1.glb",
+  "bytes": 724660,
+  "tris": 14500,
+  "bbox": {
+   "min": [
+    -0.9514,
+    -0.2357,
+    -0.0669
+   ],
+   "max": [
+    0.9477,
+    0.2364,
+    0.0636
+   ]
+  },
+  "barrelAxis": "-X",
+  "up": "+Y",
+  "muzzle": [
+   -0.951,
+   0.1,
+   0.009
+  ],
+  "trigger": [
+   0.31,
+   -0.015,
+   0
+  ],
+  "grip": [
+   0.42,
+   -0.08,
+   0
+  ],
+  "handguard": [
+   -0.08,
+   0.1,
+   0
+  ],
+  "magazine": {
+   "top": [
+    0.21,
+    -0.03,
+    0
+   ],
+   "centre": [
+    0.18,
+    -0.12,
+    0
+   ],
+   "bottom": [
+    0.13,
+    -0.22,
+    0
+   ]
+  },
+  "eject": [
+   0.24,
+   0.08,
+   -0.05
+  ],
+  "licence": "Not stated in repo; AI-generated with Meshy by the project owner (check the Meshy plan terms)",
+  "source": "assest/Meshy_AI_*_20261219_image-to-3d-texture.glb (optimised copy)"
+ },
+ "map": {
+  "file": "map.glb",
+  "bytes": 2823296,
+  "tris": 9061,
+  "bbox": {
+   "min": [
+    -44.0172,
+    -3.3013,
+    -64.9253
+   ],
+   "max": [
+    33.0129,
+    7.1528,
+    26.4103
+   ]
+  },
+  "licence": "CC-BY-4.0 as declared by the uploader; attribution required",
+  "author": "Neo_minigan (https://sketchfab.com/neominigan)",
+  "source": "https://sketchfab.com/3d-models/de-dust-2-with-real-light-4ce74cd95c584ce9b12b5ed9dc418db5",
+  "warning": "recreates a Valve map; the uploader may not hold the underlying rights"
+ },
+ "sas": {
+  "file": "sas.glb",
+  "bytes": 1329440,
+  "tris": 16469,
+  "bbox": {
+   "min": [
+    -0.0001,
+    -0.0083,
+    -0.0157
+   ],
+   "max": [
+    0.0507,
+    0.0062,
+    0.0157
+   ]
+  },
+  "licence": "NONE STATED. Internal names (characters/models/ctm_sas/ctm_sas.vmdl_c) show it was extracted from Counter-Strike 2; Valve copyright",
+  "source": "assest/sas-cs2-agent-model-blue/source/sas blue.glb (already in repo)",
+  "warning": "not licensed for redistribution as far as can be determined"
+ },
+ "tactical": {
+  "file": "tactical.glb",
+  "bytes": 592208,
+  "tris": 14000,
+  "bbox": {
+   "min": [
+    -0.5711,
+    -0.9515,
+    -0.2005
+   ],
+   "max": [
+    0.5698,
+    0.9476,
+    0.2025
+   ]
+  },
+  "licence": "Not stated in repo; AI-generated with Meshy by the project owner (check the Meshy plan terms)",
+  "source": "assest/Meshy_AI_*_20261219_image-to-3d-texture.glb (optimised copy)"
+ },
+ "w_awp": {
+  "file": "w_awp.glb",
+  "bytes": 429036,
+  "tris": 8148,
+  "bbox": {
+   "min": [
+    -0.031,
+    -0.0995,
+    -0.848
+   ],
+   "max": [
+    0.0778,
+    0.176,
+    0.368
+   ]
+  },
+  "muzzle": [
+   0,
+   0.072,
+   -0.848
+  ],
+  "eject": [
+   0.022,
+   0.08,
+   -0.115
+  ],
+  "handL": [
+   0,
+   0.03,
+   -0.3
+  ],
+  "handR": [
+   0,
+   -0.045,
+   0.022
+  ],
+  "nodes": [
+   "body",
+   "bolt",
+   "mag",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "w_famas": {
+  "file": "w_famas.glb",
+  "bytes": 305252,
+  "tris": 5048,
+  "bbox": {
+   "min": [
+    -0.0327,
+    -0.1178,
+    -0.408
+   ],
+   "max": [
+    0.0327,
+    0.182,
+    0.346
+   ]
+  },
+  "muzzle": [
+   0,
+   0.052,
+   -0.408
+  ],
+  "eject": [
+   0.024,
+   0.052,
+   0.165
+  ],
+  "handL": [
+   0,
+   0.04,
+   -0.16
+  ],
+  "handR": [
+   0,
+   -0.038,
+   0.018
+  ],
+  "nodes": [
+   "body",
+   "bolt",
+   "mag",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "w_glock": {
+  "file": "w_glock.glb",
+  "bytes": 202368,
+  "tris": 2840,
+  "bbox": {
+   "min": [
+    -0.016,
+    -0.0966,
+    -0.1365
+   ],
+   "max": [
+    0.0153,
+    0.0665,
+    0.055
+   ]
+  },
+  "muzzle": [
+   0,
+   0.044,
+   -0.1365
+  ],
+  "eject": [
+   0.014,
+   0.057,
+   -0.046
+  ],
+  "handL": [
+   0,
+   -0.027,
+   0.013
+  ],
+  "handR": [
+   0,
+   -0.027,
+   0.013
+  ],
+  "nodes": [
+   "slide",
+   "body",
+   "mag",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "w_mp5": {
+  "file": "w_mp5.glb",
+  "bytes": 365376,
+  "tris": 6196,
+  "bbox": {
+   "min": [
+    -0.0404,
+    -0.1416,
+    -0.394
+   ],
+   "max": [
+    0.0215,
+    0.132,
+    0.306
+   ]
+  },
+  "muzzle": [
+   0,
+   0.068,
+   -0.394
+  ],
+  "eject": [
+   0.018,
+   0.081,
+   -0.09
+  ],
+  "handL": [
+   0,
+   0.056,
+   -0.235
+  ],
+  "handR": [
+   0,
+   -0.036,
+   0.018
+  ],
+  "nodes": [
+   "body",
+   "bolt",
+   "mag",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "w_p90": {
+  "file": "w_p90.glb",
+  "bytes": 347472,
+  "tris": 6148,
+  "bbox": {
+   "min": [
+    -0.037,
+    -0.1044,
+    -0.216
+   ],
+   "max": [
+    0.037,
+    0.1518,
+    0.276
+   ]
+  },
+  "muzzle": [
+   0,
+   0.032,
+   -0.216
+  ],
+  "eject": [
+   0,
+   -0.058,
+   0.178
+  ],
+  "handL": [
+   0,
+   -0.04,
+   -0.092
+  ],
+  "handR": [
+   0,
+   -0.045,
+   0.012
+  ],
+  "nodes": [
+   "body",
+   "mag",
+   "bolt",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "w_scout": {
+  "file": "w_scout.glb",
+  "bytes": 393216,
+  "tris": 7428,
+  "bbox": {
+   "min": [
+    -0.031,
+    -0.09,
+    -0.662
+   ],
+   "max": [
+    0.0583,
+    0.154,
+    0.362
+   ]
+  },
+  "muzzle": [
+   0,
+   0.062,
+   -0.662
+  ],
+  "eject": [
+   0.02,
+   0.068,
+   -0.12
+  ],
+  "handL": [
+   0,
+   0.024,
+   -0.285
+  ],
+  "handR": [
+   0,
+   -0.042,
+   0.024
+  ],
+  "nodes": [
+   "body",
+   "bolt",
+   "mag",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ },
+ "w_usp": {
+  "file": "w_usp.glb",
+  "bytes": 198144,
+  "tris": 2852,
+  "bbox": {
+   "min": [
+    -0.0167,
+    -0.1016,
+    -0.332
+   ],
+   "max": [
+    0.0159,
+    0.0715,
+    0.0556
+   ]
+  },
+  "muzzle": [
+   0,
+   0.046,
+   -0.332
+  ],
+  "eject": [
+   0.016,
+   0.06,
+   -0.052
+  ],
+  "handL": [
+   0,
+   -0.028,
+   0.012
+  ],
+  "handR": [
+   0,
+   -0.028,
+   0.012
+  ],
+  "nodes": [
+   "slide",
+   "body",
+   "mag",
+   "muzzle",
+   "eject",
+   "handR",
+   "handL"
+  ],
+  "licence": "CC0-1.0 (original work made for this project)",
+  "source": "procedural: node script, no third-party mesh or texture"
+ }
+}

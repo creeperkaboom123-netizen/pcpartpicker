@@ -1,3 +1,5 @@
+**Yusuf Emir İkikat tarafından yapıldı**
+
 # CS 1.6 `de_dust2` Deathmatch & CS2 Aim Trainer
 
 Kurulum veya build gerektirmeyen, tamamen tarayıcı içinde **Three.js** ve **Web Audio API** ile çalışan iki FPS web oyunu:
@@ -12,11 +14,12 @@ Ana seçim ekranı kök dizindeki [`index.html`](./index.html) dosyasındadır v
 ## Özellikler
 
 ### CS 1.6 — `de_dust2` Deathmatch
-- **Harita Mimarisi:** GoldSrc `de_dust2` düzeni, yükseltilmiş Bombsite A, eğimli A Ramp & Catwalk, kemerli kapılar/pencereler, `L33T KR3W / Goose` yazısı ve küresel çöl dağları skybox'ı.
-- **3 Görsel Mod:** `Yüksek Kalite (CS 1.6 Gölgeli)`, `Klasik Dokulu Dust 2` ve `FPS Boost (Texturesız Dust 2)`.
-- **3D GLB Silah Modeli:** `assest/Meshy_AI_Cyberpunk_AK47_Rifle_20261219_image-to-3d-texture.glb` (`AK-47 Neon Rider (3D)`) modeli hem GitHub Pages (`https://`) hem yerel (`file://`) modlarında sorunsuz yüklenir.
-- **Çözünürlük ve Nişangah:** `1080×1080 (Stretched / Siyah Barlı)`, `4:3 1440×1080`, `1280×960` ve `Native`; Statik/Dinamik nişangah ve renk seçici.
-- **Deathmatch Oynanışı:** FFA ve Takım DM (`CT vs T`), duvar arkası vuruşları engelleyen çift ışınlı AABB görüş hattı, `B` ile Buy Menu, `V` ile Wallhack ESP, `TAB` skor tablosu, radar, mermi kovanı/izi ve 1.5 sn spawn koruması.
+- **Modlar:** Bomba modu (8 raunt kazanan alır, 7. rauntdan sonra taraf değişimi, para, kurma ve imha), takım ölüm maçı, herkes tek. Rakipler bot; çevrim içi çok oyunculu yok.
+- **Vuruş hissi:** Her silahın kendi geri tepme deseni, ilk mermi isabeti, koşma/zıplama cezası, bölgesel hasar, zırh, delme ve mesafe kaybı. Vuruş kutuları modelin iskeletinden okunur.
+- **Senkron:** Simülasyon sabit 64 Hz; ekran ara karelerle yumuşatılır. Fizik ve atış hızı FPS'ten bağımsızdır.
+- **Botlar:** Yol bulma, görüş ve ses algısı, insan benzeri nişan hatası, seri atış, bomba görevleri. Üç zorluk.
+- **Ekipman:** El bombası, flaş, sis, yelek, imha kiti.
+- **Harita stilleri:** Yüksek kalite, klasik, dokusuz ve 3B model.
 
 ### CS2 — 3D Aim Trainer & Aim Fight
 - Gridshot, Tracking, Micro-Adjust, Wide Swing, Tile Frenzy, Bot Rush ve botlarla düello yapılan Aim Fight modları.
@@ -29,16 +32,16 @@ Ana seçim ekranı kök dizindeki [`index.html`](./index.html) dosyasındadır v
 | Tuş | İşlev |
 |---|---|
 | `W A S D` | Hareket |
-| `Shift` | Sessiz Yürüme |
-| `Ctrl` / `C` | Eğilme |
+| `Shift` | Sessiz yürüme |
+| `Ctrl` / `C` | Eğilme (havadayken kasaya çıkmak için) |
 | `Space` | Zıplama |
-| `1 / 2 / 3 / Q` | Birincil / Tabanca / Bıçak / Son Silah |
-| `R` | Şarjör Değiştir |
-| `B` | Silah Menüsü (Buy Menu) |
-| `V` | Wallhack / ESP Aç-Kapat |
-| `TAB` | Skor Tablosu |
-| `F` | Silah İnceleme |
-| `Sol / Sağ Tık` | Ateş / Dürbün (AWP, Scout) |
+| `1`-`5`, `Q`, tekerlek | Birincil, tabanca, bıçak, el bombası, C4 / son silah |
+| `Sol / Sağ tık` | Ateş / dürbün, ağır bıçak darbesi, kısa atış |
+| `R` | Şarjör değiştir |
+| `B` | Satın al |
+| `G` / `E` | Silahı at / yerdekiyle değiştir, bombayı imha et |
+| `F` / `TAB` | Silahı incele / skor tablosu |
+| `V` | Duvar arkası görüş (antrenman) |
 
 ---
 
@@ -60,24 +63,20 @@ Bu depo `.github/workflows/deploy-pages.yml` iş akışını içerir:
 ## Dizin Yapısı
 
 ```text
-.
-├── .github/
-│   └── workflows/
-│       └── deploy-pages.yml
-├── assest/
-│   ├── Meshy_AI_Cyberpunk_AK47_Rifle_20261219_image-to-3d-texture.glb
-│   ├── cyberpunk-ak47-glb.js
-│   └── ... (referans görseller)
-├── cs1.6-dust2-dm/
-│   └── index.html
-├── cs2-aim-trainer/
-│   └── index.html
-├── .gitignore
-├── .nojekyll
-├── index.html
-├── LICENSE
-└── README.md
+cs1.6-dust2-dm/index.html   arayüz
+cs1.6-dust2-dm/js/game.js   oyun
+cs1.6-dust2-dm/js/world.js  çarpışma
+cs1.6-dust2-dm/js/nav.js    bot yol bulma
+cs1.6-dust2-dm/js/audio.js  sentezlenmiş sesler
+assest/opt/                 küçültülmüş modeller (oyun bunları yükler; .glb.js dosyaları yerel açılış yedeği)
+cs2-aim-trainer/index.html  aim trainer (assest/ altındaki eski modelleri kullanır)
 ```
+
+## Model kaynakları
+
+- `assest/opt/w_*.glb`, `hands*.glb`, `bomb.glb`, `ammo_crate.glb`: bu proje için üretildi, CC0.
+- 3B harita: [De_Dust 2 with real light](https://sketchfab.com/3d-models/de-dust-2-with-real-light-4ce74cd95c584ce9b12b5ed9dc418db5), Neo_minigan, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Dokular sıkıştırıldı.
+- SAS karakteri CS2 oyun dosyalarından çıkarılmış görünüyor; MIT lisansı bu modeli kapsamaz.
 
 ## Lisans
 
