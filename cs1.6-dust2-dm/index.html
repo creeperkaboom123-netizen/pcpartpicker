@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CS 1.6 — de_dust2 Deathmatch</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b0f0c'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ffb000' stroke-width='4'/%3E%3Cpath d='M32 6v14M32 44v14M6 32h14M44 32h14' stroke='%23ffb000' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='3.5' fill='%234ade80'/%3E%3C/svg%3E" />
   <style>
     :root {
       --cs-amber: #ffb000;
@@ -663,6 +664,7 @@
       </div>
 
       <div class="btn-row">
+        <a href="../index.html" class="btn" style="text-decoration:none; display:inline-flex; align-items:center;">← Oyun Seçimi</a>
         <button type="button" id="btn-start" class="btn btn-amber">de_dust2 Deathmatch Başlat</button>
       </div>
     </div>
@@ -2125,7 +2127,7 @@
         refreshMenuDemo();
       });
 
-      loadGlbAsset('sas', '../assest/sas-cs2-agent-model-blue/source/sas blue.glb', ['../assest/sas-blue-glb-1.js', '../assest/sas-blue-glb-2.js'], function (gltf) {
+      loadGlbAsset('sas', '../assest/sas-cs2-agent-model-blue/source/sas%20blue.glb', ['../assest/sas-blue-glb-1.js', '../assest/sas-blue-glb-2.js'], function (gltf) {
         var root = gltf.scene;
         sanitizeGlbMaterials(root);
         root.updateMatrixWorld(true);

@@ -82,6 +82,3 @@ Bu depo `.github/workflows/deploy-pages.yml` iş akışını içerir:
 ## Lisans
 
 [MIT License](./LICENSE)
-"# cs-1.6-deathmatch" 
-"# cs-1.6-deathmatch-" 
-"# pcpartpicker" 
