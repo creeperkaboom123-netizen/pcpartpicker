@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS Tarayıcı Arcade — CS 1.6 de_dust2 DM &amp; CS2 Aim Trainer</title>
+  <style>
+    :root {
+      --bg: #0b0f0c;
+      --panel: #131a15;
+      --border: #2a3a2d;
+      --amber: #ffb000;
+      --amber-glow: rgba(255, 176, 0, 0.16);
+      --green: #4ade80;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:
+        radial-gradient(circle at 20% 15%, rgba(255, 176, 0, 0.11), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(74, 222, 128, 0.08), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 18px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 980px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--amber);
+      background: var(--amber-glow);
+      color: var(--amber);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(26px, 4vw, 38px);
+      letter-spacing: 0.5px;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover {
+      border-color: var(--amber);
+      transform: translateY(-2px);
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: var(--amber);
+    }
+    .card p {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .tag {
+      font-size: 11.5px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      color: #cbd5e1;
+    }
+    .play-btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: #c27803;
+      border: 1px solid var(--amber);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      padding: 11px 16px;
+      border-radius: 5px;
+      letter-spacing: 0.4px;
+    }
+    .play-btn:hover { background: #d98806; }
+    .controls {
+      background: rgba(19, 26, 21, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      justify-content: center;
+    }
+    .controls b { color: var(--amber); font-family: Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Three.js · Kurulumsuz Tarayıcı FPS</div>
+      <h1>CS Tarayıcı Oyunları</h1>
+      <p class="sub">Doğrudan tarayıcıda çalışan CS 1.6 Deathmatch ve CS2 3D Aim Antrenmanı</p>
+    </header>
+
+    <div class="grid">
+      <article class="card">
+        <div>
+          <h2>CS 1.6 — de_dust2 Deathmatch</h2>
+          <p>
+            Klasik GoldSrc <code>de_dust2</code> haritasında botlara karşı FFA &amp; Takımlı Deathmatch.
+            Yükseltilmiş Bombsite A, A Ramp, 3D GLB AK-47 Neon Rider, 1080×1080 &amp; 4:3 Stretched çözünürlük,
+            FPS Boost modu, Buy Menu ve Wallhack ESP içerir.
+          </p>
+          <div class="tags">
+            <span class="tag">de_dust2 3D</span>
+            <span class="tag">3D GLB AK-47</span>
+            <span class="tag">4:3 &amp; 1080×1080</span>
+            <span class="tag">FFA / TDM Botlar</span>
+            <span class="tag">FPS Boost</span>
+          </div>
+        </div>
+        <a class="play-btn" href="./cs1.6-dust2-dm/index.html">CS 1.6 Deathmatch Oyna</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>CS2 — 3D Aim Trainer &amp; Aim Fight</h2>
+          <p>
+            Pointer Lock FPS kontrolü, Web Audio ses sentezi, Gridshot, Tracking, Micro-Adjust,
+            Wide Swing, Tile Frenzy, Bot Rush ve botlarla düello yapılan Aim Fight modu.
+          </p>
+          <div class="tags">
+            <span class="tag">Gridshot &amp; Tracking</span>
+            <span class="tag">Wide Swing</span>
+            <span class="tag">Tile Frenzy</span>
+            <span class="tag">Aim Fight</span>
+            <span class="tag">Crosshair Editör</span>
+          </div>
+        </div>
+        <a class="play-btn" href="./cs2-aim-trainer/index.html">CS2 Aim Trainer Aç</a>
+      </article>
+    </div>
+
+    <div class="controls">
+      <span><b>WASD</b> Hareket</span>
+      <span><b>Shift</b> Yürü</span>
+      <span><b>Ctrl / C</b> Eğil</span>
+      <span><b>Space</b> Zıpla</span>
+      <span><b>1 / 2 / 3 / Q</b> Silah Değiştir</span>
+      <span><b>R</b> Şarjör</span>
+      <span><b>B</b> Silah Al</span>
+      <span><b>V</b> Wallhack ESP</span>
+      <span><b>TAB</b> Skor Tablosu</span>
+    </div>
+  </div>
+</body>
+</html>
